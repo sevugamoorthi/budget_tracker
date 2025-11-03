@@ -29,7 +29,8 @@ This guide explains how to convert it into a fully installable **Android APK** u
 
 1. **Install dependencies:**
    ```bash
-   npm install
+   nvm install 22
+   nvm use 22
    ```
 
 2. **Run development server:**
