@@ -1,0 +1,5 @@
+{
+  "name": "Smart Budget Tracker",
+  "description": "A smart budget tracking application that helps you manage your finances with ease and clarity by automatically suggesting expense categories.",
+  "requestFramePermissions": []
+}

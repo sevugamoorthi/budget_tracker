@@ -1,0 +1,21 @@
+{
+  "name": "Smart Budget Tracker",
+  "short_name": "Budget",
+  "description": "A smart budget tracking application that helps you manage your finances with ease and clarity by automatically suggesting expense categories.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
